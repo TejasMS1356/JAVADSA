@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/TejasMS1356/JAVADSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/TejasMS1356/JAVADSA/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/TejasMS1356/JAVADSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/TejasMS1356/JAVADSA/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/TejasMS1356/JAVADSA/tree/master/0844-backspace-string-compare) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/TejasMS1356/JAVADSA/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/TejasMS1356/JAVADSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/TejasMS1356/JAVADSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/TejasMS1356/JAVADSA/tree/master/0682-baseball-game) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/TejasMS1356/JAVADSA/tree/master/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/TejasMS1356/JAVADSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Enumeration
 |  |
