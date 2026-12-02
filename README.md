@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/TejasMS1356/JAVADSA/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/TejasMS1356/JAVADSA/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/TejasMS1356/JAVADSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TejasMS1356/JAVADSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/TejasMS1356/JAVADSA/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/TejasMS1356/JAVADSA/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/TejasMS1356/JAVADSA/tree/master/0739-daily-temperatures) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/TejasMS1356/JAVADSA/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/TejasMS1356/JAVADSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/TejasMS1356/JAVADSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TejasMS1356/JAVADSA/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/TejasMS1356/JAVADSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/TejasMS1356/JAVADSA/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/TejasMS1356/JAVADSA/tree/master/0844-backspace-string-compare) |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/TejasMS1356/JAVADSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/TejasMS1356/JAVADSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/TejasMS1356/JAVADSA/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
