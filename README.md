@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/TejasMS1356/JAVADSA/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/TejasMS1356/JAVADSA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/TejasMS1356/JAVADSA/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/TejasMS1356/JAVADSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/TejasMS1356/JAVADSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0844-backspace-string-compare](https://github.com/TejasMS1356/JAVADSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/TejasMS1356/JAVADSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/TejasMS1356/JAVADSA/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/TejasMS1356/JAVADSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/TejasMS1356/JAVADSA/tree/master/0268-missing-number) |
+| [0383-ransom-note](https://github.com/TejasMS1356/JAVADSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/TejasMS1356/JAVADSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/TejasMS1356/JAVADSA/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/TejasMS1356/JAVADSA/tree/master/0904-fruit-into-baskets) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/TejasMS1356/JAVADSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/TejasMS1356/JAVADSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/TejasMS1356/JAVADSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3527-find-the-most-common-response](https://github.com/TejasMS1356/JAVADSA/tree/master/3527-find-the-most-common-response) |
