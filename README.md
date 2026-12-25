@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/TejasMS1356/JAVADSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/TejasMS1356/JAVADSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/TejasMS1356/JAVADSA/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/TejasMS1356/JAVADSA/tree/master/0836-rectangle-overlap) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/TejasMS1356/JAVADSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/TejasMS1356/JAVADSA/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/TejasMS1356/JAVADSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/TejasMS1356/JAVADSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/TejasMS1356/JAVADSA/tree/master/0268-missing-number) |
@@ -382,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/TejasMS1356/JAVADSA/tree/master/0986-interval-list-intersections) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/TejasMS1356/JAVADSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
